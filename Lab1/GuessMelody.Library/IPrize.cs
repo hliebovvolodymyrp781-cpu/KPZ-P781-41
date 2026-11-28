@@ -1,13 +1,11 @@
 namespace GuessMelody.Library;
 
-/// <summary>
-/// Абстрактний продукт 3: приз за вгадану мелодію.
-/// </summary>
+// Абстрактний продукт 3: приз за вгадану мелодію.
 public interface IPrize
 {
-    /// <summary>Назва призу.</summary>
+    // Назва призу.
     string Name { get; }
 
-    /// <summary>Кількість балів за правильну відповідь.</summary>
+    // Кількість балів за правильну відповідь.
     int Points { get; }
 }

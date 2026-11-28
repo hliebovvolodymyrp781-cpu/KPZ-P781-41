@@ -1,13 +1,11 @@
 namespace GuessMelody.Library;
 
-/// <summary>
-/// Абстрактний продукт 2: підказка до мелодії.
-/// </summary>
+// Абстрактний продукт 2: підказка до мелодії.
 public interface IHint
 {
-    /// <summary>Текст підказки.</summary>
+    // Текст підказки.
     string Text { get; }
 
-    /// <summary>У скільки разів підказка зменшує виграш (наприклад, 2 - удвічі).</summary>
+    // У скільки разів підказка зменшує виграш (наприклад, 2 - удвічі).
     int PenaltyDivider { get; }
 }
