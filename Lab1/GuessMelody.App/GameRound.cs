@@ -2,10 +2,8 @@ using GuessMelody.Library;
 
 namespace GuessMelody.App;
 
-/// <summary>
-/// Клієнт патерну. Працює тільки з абстракціями (IRoundFactory, IMelody, IHint, IPrize)
-/// і не знає, об'єкти якого саме жанру йому створила фабрика.
-/// </summary>
+// Клієнт патерну. Працює тільки з абстракціями (IRoundFactory, IMelody, IHint, IPrize)
+// і не знає, об'єкти якого саме жанру йому створила фабрика.
 public class GameRound
 {
     private readonly string _category;
@@ -21,7 +19,7 @@ public class GameRound
         _prize = factory.CreatePrize();
     }
 
-    /// <summary>Проводить раунд і повертає кількість зароблених балів.</summary>
+    // Проводить раунд і повертає кількість зароблених балів.
     public int Play()
     {
         Console.WriteLine();
