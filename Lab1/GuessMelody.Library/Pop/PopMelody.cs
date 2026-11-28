@@ -1,6 +1,6 @@
 namespace GuessMelody.Library.Pop;
 
-/// <summary>Конкретний продукт: естрадна (поп) мелодія.</summary>
+// Конкретний продукт: естрадна (поп) мелодія.
 public class PopMelody : IMelody
 {
     public string Title => "Червона рута";

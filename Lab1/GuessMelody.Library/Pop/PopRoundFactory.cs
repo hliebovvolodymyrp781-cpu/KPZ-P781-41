@@ -1,6 +1,6 @@
 namespace GuessMelody.Library.Pop;
 
-/// <summary>Конкретна фабрика 1: раунд "Поп-музика".</summary>
+// Конкретна фабрика 1: раунд "Поп-музика".
 public class PopRoundFactory : IRoundFactory
 {
     public string Category => "Поп-музика";

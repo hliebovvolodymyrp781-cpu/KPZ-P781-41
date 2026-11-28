@@ -1,6 +1,6 @@
 namespace GuessMelody.Library.Pop;
 
-/// <summary>Конкретний продукт: приз за поп-мелодію.</summary>
+// Конкретний продукт: приз за поп-мелодію.
 public class PopPrize : IPrize
 {
     public string Name => "Золотий мікрофон";
