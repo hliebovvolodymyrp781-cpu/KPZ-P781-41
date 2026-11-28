@@ -1,6 +1,6 @@
 namespace GuessMelody.Library.Classic;
 
-/// <summary>Конкретна фабрика 3: раунд "Класика".</summary>
+// Конкретна фабрика 3: раунд "Класика".
 public class ClassicRoundFactory : IRoundFactory
 {
     public string Category => "Класика";

@@ -1,6 +1,6 @@
 namespace GuessMelody.Library.Classic;
 
-/// <summary>Конкретний продукт: приз за класичну мелодію.</summary>
+// Конкретний продукт: приз за класичну мелодію.
 public class ClassicPrize : IPrize
 {
     public string Name => "Кришталевий скрипковий ключ";

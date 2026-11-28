@@ -1,6 +1,6 @@
 namespace GuessMelody.Library.Classic;
 
-/// <summary>Конкретний продукт: підказка до класичної мелодії.</summary>
+// Конкретний продукт: підказка до класичної мелодії.
 public class ClassicHint : IHint
 {
     public string Text => "Твір Миколи Леонтовича, у світі відомий як \"Carol of the Bells\".";

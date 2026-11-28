@@ -1,6 +1,6 @@
 namespace GuessMelody.Library.Classic;
 
-/// <summary>Конкретний продукт: класична мелодія.</summary>
+// Конкретний продукт: класична мелодія.
 public class ClassicMelody : IMelody
 {
     public string Title => "Щедрик";
