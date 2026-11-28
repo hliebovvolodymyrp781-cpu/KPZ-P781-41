@@ -1,0 +1,8 @@
+# Результати збірки
+bin/
+obj/
+
+# Службові файли Visual Studio
+.vs/
+*.user
+*.suo
