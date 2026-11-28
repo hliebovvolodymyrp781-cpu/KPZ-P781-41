@@ -1,6 +1,6 @@
 namespace GuessMelody.Library.Rock;
 
-/// <summary>Конкретний продукт: рок-мелодія.</summary>
+// Конкретний продукт: рок-мелодія.
 public class RockMelody : IMelody
 {
     public string Title => "Обійми";

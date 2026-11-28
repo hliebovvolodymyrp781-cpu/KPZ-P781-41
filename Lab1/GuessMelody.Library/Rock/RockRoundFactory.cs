@@ -1,6 +1,6 @@
 namespace GuessMelody.Library.Rock;
 
-/// <summary>Конкретна фабрика 2: раунд "Рок".</summary>
+// Конкретна фабрика 2: раунд "Рок".
 public class RockRoundFactory : IRoundFactory
 {
     public string Category => "Рок";

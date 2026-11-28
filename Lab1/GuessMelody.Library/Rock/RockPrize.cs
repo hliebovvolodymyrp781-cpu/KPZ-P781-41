@@ -1,6 +1,6 @@
 namespace GuessMelody.Library.Rock;
 
-/// <summary>Конкретний продукт: приз за рок-мелодію.</summary>
+// Конкретний продукт: приз за рок-мелодію.
 public class RockPrize : IPrize
 {
     public string Name => "Платинова гітара";
