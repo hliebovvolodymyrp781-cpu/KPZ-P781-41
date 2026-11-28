@@ -19,3 +19,11 @@
 Є три бланки: з однією відповіддю, з декількома відповідями і «так або ні». Кожен бланк створює свої кнопки (RadioButton, CheckButton, Button).
 
 Класи патерну лежать в бібліотеці TestBlanks.Library (dll), консольна програма - TestBlanks.App.
+
+## Лаб 3. Singleton
+
+Варіант 5 - картотека лікаря.
+
+Є три класи-одинаки: DbManager (база даних картотеки), Logger (лог дій користувача) і DocumentSaver (збереження документів в файл). DbManager логує операції через Logger, а Logger зберігає лог через DocumentSaver.
+
+Класи патерну лежать в бібліотеці DoctorCards.Library (dll), консольна програма - DoctorCards.App.
